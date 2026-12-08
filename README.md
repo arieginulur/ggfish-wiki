@@ -3,6 +3,8 @@ description: >-
   Dokumentasi resmi GukGukCraft-CustomFishing v1.0.0 — plugin memancing taktis &
   realistis untuk Java Edition dan Bedrock Edition (Purpur/Paper 1.21.3–1.21.11+).
 icon: house
+cover: .gitbook/assets/cover-banner.svg
+coverY: 0
 ---
 
 # GukGukCraft-CustomFishing

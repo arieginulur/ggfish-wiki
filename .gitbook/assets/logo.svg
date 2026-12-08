@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="GukGukCraft Custom Fishing Logo">
+  <defs>
+    <radialGradient id="bgGrad" cx="35%" cy="25%" r="80%">
+      <stop offset="0%" stop-color="#123A63"/>
+      <stop offset="55%" stop-color="#081C34"/>
+      <stop offset="100%" stop-color="#040D1A"/>
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="fishGrad" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="35%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="hookGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0369A1"/>
+      <stop offset="50%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#075985" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.85"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="badgeClip">
+      <rect x="24" y="24" width="464" height="464" rx="112"/>
+    </clipPath>
+  </defs>
+
+  <!-- Squircle Badge Backdrop -->
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Aura & Decorative Water Rings inside badge -->
+  <g clip-path="url(#badgeClip)">
+    <circle cx="256" cy="215" r="165" fill="#0EA5E9" opacity="0.10"/>
+    <circle cx="256" cy="215" r="115" fill="#38BDF8" opacity="0.09"/>
+    <circle cx="256" cy="245" r="185" fill="none" stroke="#38BDF8" stroke-width="2" opacity="0.16" stroke-dasharray="10 12"/>
+
+    <!-- Stylized Ocean Waves Bottom -->
+    <path d="M 16 365 Q 95 322, 178 355 T 346 348 T 496 362 L 496 496 L 16 496 Z" fill="url(#waveGrad2)"/>
+    <path d="M 16 392 Q 112 346, 212 382 T 404 374 T 496 390 L 496 496 L 16 496 Z" fill="url(#waveGrad1)"/>
+    <path d="M 16 426 Q 130 392, 256 418 T 496 414 L 496 496 L 16 496 Z" fill="#06203B" opacity="0.65"/>
+
+    <!-- Golden Fishing Hook Emblem -->
+    <g filter="url(#softGlow)">
+      <!-- Hook Eye -->
+      <circle cx="328" cy="112" r="20" fill="none" stroke="url(#hookGrad)" stroke-width="14"/>
+      <!-- Hook Shank & Curve -->
+      <path d="M 328 132 L 328 286 C 328 358, 266 404, 198 394 C 138 386, 102 332, 114 274 C 122 238, 146 218, 168 206"
+            fill="none" stroke="url(#hookGrad)" stroke-width="24" stroke-linecap="round"/>
+      <!-- Hook Barb Tip -->
+      <path d="M 168 206 L 130 226 L 154 252 Z" fill="url(#hookGrad)"/>
+    </g>
+
+    <!-- Sleek Leaping Marlin / Fish Silhouette -->
+    <g filter="url(#softGlow)">
+      <!-- Main curved body -->
+      <path d="M 122 178
+               C 162 126, 242 108, 314 146
+               C 350 165, 382 198, 412 214
+               C 374 226, 336 226, 298 214
+               C 254 200, 212 208, 178 244
+               C 162 260, 150 282, 142 308
+               C 122 278, 118 242, 134 214
+               C 106 206, 86 196, 74 186
+               C 90 182, 108 180, 122 178 Z"
+            fill="url(#fishGrad)"/>
+      <!-- Dorsal Sail Fin -->
+      <path d="M 186 142 C 216 96, 274 96, 304 134 C 266 130, 224 132, 186 142 Z"
+            fill="#7DD3FC" opacity="0.92"/>
+      <!-- Tail Fin Fork -->
+      <path d="M 142 308 C 110 296, 84 310, 74 334 C 102 324, 124 324, 142 324 C 136 346, 144 368, 162 384 C 160 356, 158 332, 142 308 Z"
+            fill="#38BDF8"/>
+      <!-- Highlight stripe on body -->
+      <path d="M 170 162 C 220 132, 286 136, 344 176" fill="none" stroke="#F0F9FF" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+      <!-- Eye -->
+      <circle cx="330" cy="176" r="8" fill="#041020"/>
+      <circle cx="332" cy="174" r="3" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Water Splash Droplets -->
+    <circle cx="394" cy="154" r="8" fill="#7DD3FC" opacity="0.85"/>
+    <circle cx="418" cy="174" r="5" fill="#BAE6FD" opacity="0.8"/>
+    <circle cx="114" cy="146" r="6" fill="#FDE68A" opacity="0.85"/>
+    <circle cx="378" cy="316" r="7" fill="#38BDF8" opacity="0.75"/>
+  </g>
+
+  <!-- Crisp Outer Border Ring -->
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="none" stroke="url(#ringGrad)" stroke-width="10"/>
+</svg>
