@@ -1,11 +1,11 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: "GukGukCraft Custom Fishing"
+  title: GukGukCraft Custom Fishing
   structure:
     - type: space
       key: gukgukcraft-custom-fishing
-      title: "GukGukCraft Custom Fishing"
-      path: "wiki"
+      title: GukGukCraft Custom Fishing
+      path: wiki
       default: true
       content:
-        directory: "./"
+        directory: ./
